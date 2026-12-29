@@ -313,6 +313,26 @@
    ]
   },
   {
+   "org": "University of Doha for Science and Technology",
+   "place": "Qatar",
+   "role": "Research Collaborator",
+   "period": "November 2026 – Present",
+   "bullets": [
+    "Joint research on several projects, including federated learning, blockchain, and trustworthy AI.",
+    "Several joint journal publications under review in Q1/Q2 journals, including Scientific Reports (IF:4.9)."
+   ]
+  },
+  {
+   "org": "FAST-NUCES",
+   "place": "Islamabad, Pakistan",
+   "role": "Research Collaborator",
+   "period": "2025 – Present",
+   "bullets": [
+    "Joint research on several projects, including federated learning, blockchain, and trustworthy AI.",
+    "Several joint journal publications under review in Q1/Q2 journals."
+   ]
+  },
+  {
    "org": "University of Gujrat",
    "place": "Gujrat, Pakistan",
    "role": "Senior Lecturer, Department of Computer Science",
@@ -348,6 +368,13 @@
    "bullets": [
     "ERP solutions for multinational textile companies."
    ]
+  },
+  {
+   "org": "",
+   "place": "",
+   "role": "",
+   "period": "",
+   "bullets": []
   }
  ],
  "education": [
